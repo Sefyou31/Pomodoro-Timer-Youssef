@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pomodoro Timer</title>
+</head>
+<body>
+    <div id="principal-container">
+        <div class="container_content">
+            <header><h1>Pomo<span class="doro">doro</span> Timer</h1></header>
+            
+            <div class="choice_mods">
+                <button id="btn-work" class="mode_btn_design">Travail</button>
+                <button id="btn-break" class="mode_btn_design">Pause</button>
+            </div>
+            <div class="circle_svg">
+                <svg viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+                    <circle class="circle_svg_bg" cx="140" cy="140" r="125"></circle>
+                </svg>
+                
+                <div  class="time_display">
+                    <div id="time-display" class="time">25:00</div>
+                </div>
+            </div>
+            <div class="sessions_top_controls">
+                <div class = "top_controls">
+                </div>
+                <div class="sessions">
+                    <span class="sessions-label"><span id="session-count">0</span> session(s)</span>
+                </div>
+            </div>
+            <div class="controls">
+                <button id="btn-start" class="btn_start">▶ Début</button>
+                <button id="btn-reset" class="btn_reset">↺ Recommencer</button>
+            </div>
+            <div class="time_choice_mods">
+                <div class="time_choice">
+                    <label>Travail (min)</label>
+                    <input id="input-work" min="1" max="60" type="number" value="25">
+                </div>
+                <div class="time_choice">
+                    <label>Break (min)</label>
+                    <input id="input-break" min="1" max="60" type="number" value="5">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
